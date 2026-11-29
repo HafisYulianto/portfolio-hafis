@@ -274,6 +274,15 @@ export const achievements = {
     },
     {
       id: 1,
+      title: "Juara 1 Web Design - TeknoCom International Competition 2026",
+      issuer: "TeknoCom International",
+      year: "2026",
+      desc: "Meraih Juara 1 Web Design di ajang bergengsi TeknoCom International Competition 2026, bersaing di kancah internasional dengan tema 'Next-Generation Technologies for Global Challenges'.",
+      image: null,
+      link: "https://www.instagram.com/p/DZ39AyXzX-z/",
+    },
+    {
+      id: 2,
       title: "Juara 1 Wilayah 1 KRTI - Divisi VTOL",
       issuer: "Puspresnas",
       year: "2025",
@@ -303,6 +312,15 @@ export const achievements = {
     },
     {
       id: 1,
+      title: "1st Place Web Design - TeknoCom International Competition 2026",
+      issuer: "TeknoCom International",
+      year: "2026",
+      desc: "Achieved 1st Place in Web Design at the prestigious TeknoCom International Competition 2026, competing on an international stage under the theme 'Next-Generation Technologies for Global Challenges'.",
+      image: null,
+      link: "https://www.instagram.com/p/DZ39AyXzX-z/",
+    },
+    {
+      id: 2,
       title: "1st Place Region 1 KRTI - VTOL Division",
       issuer: "Puspresnas",
       year: "2025",
