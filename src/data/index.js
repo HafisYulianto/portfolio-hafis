@@ -293,6 +293,15 @@ export const achievements = {
   ],
   en: [
     {
+      id: 0,
+      title: "1st Place Web Design - Innovation 4 Force (I4F) 2026 International",
+      issuer: "Politeknik Negeri Lampung",
+      year: "2026",
+      desc: "Achieved 1st Place in Web Design at I4F 2026 International, competed against delegations from Indonesia, Malaysia, Cambodia, and Vietnam. Together with Resiana Pahleppi, we designed AeroSuoh — a smart tourism platform and geothermal monitoring dashboard for the Suoh region, West Lampung.",
+      image: aeroSuohImg,
+      link: "https://lnkd.in/gbMxrDTi",
+    },
+    {
       id: 1,
       title: "1st Place Region 1 KRTI - VTOL Division",
       issuer: "Puspresnas",
