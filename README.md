@@ -1,7 +1,7 @@
 <div align="center">
 
   # ✨ Premium High-End React Portfolio
-  ### 🚀 Hafis Yulianto — Web Developer | UI/UX Designer | QA | Professional Drone Pilot
+  ### 🚀 Hafis Yulianto — Software Developer | UI/UX Designer | QA | Professional Drone Pilot
 
   <p align="center">
     <img src="./preview.png" alt="Portfolio Preview" width="100%" style="border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);" />
@@ -188,7 +188,7 @@ export const projects = {
     <td align="center">
       <img src="./src/assets/profile.jpg" width="140px" style="border-radius: 50%;" alt="Hafis Yulianto" /><br />
       <b>Hafis Yulianto</b><br />
-      <sub>Web Developer | UI/UX Designer | QA | Pilot Drone</sub>
+      <sub>Software Developer | UI/UX Designer | QA | Pilot Drone</sub>
     </td>
   </tr>
 </table>

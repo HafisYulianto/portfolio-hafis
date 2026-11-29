@@ -38,11 +38,11 @@ export const personalData = {
     },
   ],
   id: {
-    role: "Web Developer | UI/UX Designer | Quality Assurance | Pilot Drone",
+    role: "Software Developer | UI/UX Designer | Quality Assurance | Pilot Drone",
     description: "Mahasiswa yang berfokus pada pengembangan website modern.",
   },
   en: {
-    role: "Web Developer | UI/UX Designer | Quality Assurance | Drone Pilot",
+    role: "Software Developer | UI/UX Designer | Quality Assurance | Drone Pilot",
     description: "A student focusing on modern website development.",
   }
 };
@@ -269,6 +269,8 @@ export const achievements = {
       issuer: "TeknoCom International",
       year: "2026",
       desc: "Meraih Juara 1 dalam kategori Web Design pada kompetisi internasional TeknoCom 2026 dengan mengusung tema 'Next-Generation Technologies for Global Challenges'.",
+      image: teknoComImg, // Foto sertifikat/prestasi (import gambar atau isi URL)
+      link: "", // Link kredensial / sertifikat / pengumuman (opsional)
     },
     {
       id: 2,
@@ -276,6 +278,8 @@ export const achievements = {
       issuer: "Universitas Teknokrat Indonesia",
       year: "2025",
       desc: "Kompetisi Web Programming dengan website yang di buat, SiLapor (Sistem Lampung Melapor).",
+      image: null,
+      link: "",
     },
     {
       id: 3,
@@ -283,6 +287,8 @@ export const achievements = {
       issuer: "Puspresnas",
       year: "2025",
       desc: "Wahana UAV VTOL autonomous yang mampu lepas landas vertikal, terbang horizontal, serta melakukan pick and drop payload secara otomatis.",
+      image: null,
+      link: "",
     },
     {
       id: 4,
@@ -290,6 +296,8 @@ export const achievements = {
       issuer: "Puspresnas",
       year: "2024",
       desc: "Mengembangkan drone SAR hybrid yang mampu beroperasi di dua medan, darat dan udara, serta dilengkapi sistem deteksi untuk mengidentifikasi keberadaan manusia.",
+      image: null,
+      link: "",
     }
   ],
   en: [
@@ -299,6 +307,8 @@ export const achievements = {
       issuer: "TeknoCom International",
       year: "2026",
       desc: "Achieved 1st Place in the Web Design category at the TeknoCom 2026 International Competition under the theme 'Next-Generation Technologies for Global Challenges'.",
+      image: teknoComImg,
+      link: "",
     },
     {
       id: 2,
@@ -306,6 +316,8 @@ export const achievements = {
       issuer: "Universitas Teknokrat Indonesia",
       year: "2025",
       desc: "Web Programming competition featuring the created website, SiLapor (Lampung Reporting System).",
+      image: null,
+      link: "",
     },
     {
       id: 3,
@@ -313,6 +325,8 @@ export const achievements = {
       issuer: "Puspresnas",
       year: "2025",
       desc: "An autonomous VTOL UAV capable of vertical takeoff, horizontal flight, and automatic payload pick-and-drop.",
+      image: null,
+      link: "",
     },
     {
       id: 4,
@@ -320,6 +334,8 @@ export const achievements = {
       issuer: "Puspresnas",
       year: "2024",
       desc: "Developed a hybrid SAR drone capable of operating in both land and air, equipped with a detection system to identify human presence.",
+      image: null,
+      link: "",
     }
   ]
 };
@@ -334,14 +350,18 @@ export const certifications = {
       title: "Sertifikasi Junior Web Developer",
       issuer: "BNSP - Badan Nasional Sertifikasi Profesi",
       year: "2025",
-      desc: "Sertifikasi kompetensi di bidang pengembangan web yang mencakup dasar frontend, backend, serta penerapan standar pengembangan aplikasi web."
+      desc: "Sertifikasi kompetensi di bidang pengembangan web yang mencakup dasar frontend, backend, serta penerapan standar pengembangan aplikasi web.",
+      image: null, // Masukkan foto sertifikat di sini (import file atau URL)
+      link: "", // Masukkan link kredensial / verifikasi sertifikat di sini
     },
     {
       id: 2,
       title: "Sertifikasi Pilot Drone Profesional",
       issuer: "APDI - Asosiasi Pilot Drone Indonesia",
       year: "2025",
-      desc: "Sertifikasi kompetensi di bidang pilot drone yang mencakup dasar drone, serta kompetensi teknis, mematuhi regulasi penerbangan, dan menjamin keselamatan operasional."
+      desc: "Sertifikasi kompetensi di bidang pilot drone yang mencakup dasar drone, serta kompetensi teknis, mematuhi regulasi penerbangan, dan menjamin keselamatan operasional.",
+      image: null,
+      link: "",
     }
   ],
   en: [
@@ -350,14 +370,18 @@ export const certifications = {
       title: "Junior Web Developer Certification",
       issuer: "BNSP - Indonesian Professional Certification Authority",
       year: "2025",
-      desc: "Competency certification in web development covering frontend and backend basics, and web application development standards."
+      desc: "Competency certification in web development covering frontend and backend basics, and web application development standards.",
+      image: null,
+      link: "",
     },
     {
       id: 2,
       title: "Professional Drone Pilot Certification",
       issuer: "APDI - Indonesian Drone Pilot Association",
       year: "2025",
-      desc: "Competency certification in drone piloting covering drone basics, technical competence, flight regulation compliance, and operational safety."
+      desc: "Competency certification in drone piloting covering drone basics, technical competence, flight regulation compliance, and operational safety.",
+      image: null,
+      link: "",
     }
   ]
 };
