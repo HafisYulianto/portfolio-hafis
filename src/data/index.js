@@ -39,11 +39,11 @@ export const personalData = {
   ],
   id: {
     role: "Software Developer | UI/UX Designer | Quality Assurance | Pilot Drone",
-    description: "Mahasiswa yang berfokus pada pengembangan website modern.",
+    description: "Mahasiswa pengembang website modern dengan keahlian menyeluruh di bidang desain antarmuka, pemrograman, dan penjaminan mutu sistem, serta tersertifikasi sebagai pilot drone.",
   },
   en: {
     role: "Software Developer | UI/UX Designer | Quality Assurance | Drone Pilot",
-    description: "A student focusing on modern website development.",
+    description: "A modern web developer student with comprehensive expertise in interface design, programming, and system quality assurance, who is also certified as a drone pilot.",
   }
 };
 
