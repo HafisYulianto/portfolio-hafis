@@ -71,7 +71,7 @@ const About = () => {
           >
             <div className="p-6 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10 hover:border-blue-500/50 transition-all group">
               <Monitor className="text-blue-400 mb-4 group-hover:scale-110 transition-transform" size={32} />
-              <h3 className="text-xl font-bold text-white mb-2">Web Development</h3>
+              <h3 className="text-xl font-bold text-white mb-2">Software Development</h3>
               <p className="text-sm text-gray-400 text-justify">{language === 'id' ? "Membangun website modern dengan React, Next.js, dan Tailwind." : "Building modern websites with React, Next.js, and Tailwind."}</p>
             </div>
 
