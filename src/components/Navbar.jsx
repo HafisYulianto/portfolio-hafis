@@ -22,121 +22,145 @@ const Navbar = () => {
     }
   };
 
-  // Efek navbar berubah warna saat discroll
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
+    const handleScroll = () => setScrolled(window.scrollY > 50);
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Tutup menu mobile saat resize ke layar besar
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 1024) setIsOpen(false);
+    };
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   const navLinks = language === 'id' ? [
-    { name: "Beranda", href: "#home" },
-    { name: "Tentang", href: "#about" },
-    { name: "Keahlian", href: "#skills" },
-    { name: "Pengalaman", href: "#experience" },
-    { name: "Proyek", href: "#projects" },
-    { name: "Kontak", href: "#contact" },
+    { name: "Beranda",     href: "#home" },
+    { name: "Tentang",     href: "#about" },
+    { name: "Keahlian",    href: "#skills" },
+    { name: "Pengalaman",  href: "#experience" },
+    { name: "Prestasi",    href: "#achievements" },
+    { name: "Sertifikasi", href: "#certifications" },
+    { name: "Proyek",      href: "#projects" },
+    { name: "Kontak",      href: "#contact" },
   ] : [
-    { name: "Home", href: "#home" },
-    { name: "About", href: "#about" },
-    { name: "Skills", href: "#skills" },
-    { name: "Experience", href: "#experience" },
-    { name: "Projects", href: "#projects" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home",           href: "#home" },
+    { name: "About",          href: "#about" },
+    { name: "Skills",         href: "#skills" },
+    { name: "Experience",     href: "#experience" },
+    { name: "Achievements",   href: "#achievements" },
+    { name: "Certifications", href: "#certifications" },
+    { name: "Projects",       href: "#projects" },
+    { name: "Contact",        href: "#contact" },
   ];
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 flex flex-col items-center px-4 ${
-        scrolled ? "pt-4" : "pt-6"
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 flex flex-col items-center px-3 sm:px-4 ${
+        scrolled ? "pt-3 sm:pt-4" : "pt-4 sm:pt-6"
       }`}
     >
-      <div 
-        className={`flex justify-between items-center transition-all duration-500 relative z-50 ${
-          scrolled 
-            ? "w-full max-w-4xl bg-[#030712]/80 backdrop-blur-2xl border border-white/10 rounded-full px-6 md:px-8 py-3 shadow-[0_20px_40px_rgba(0,0,0,0.8)]" 
-            : "w-full container px-4 py-2 bg-transparent"
+      <div
+        className={`flex justify-between items-center transition-all duration-500 relative z-50 w-full ${
+          scrolled
+            ? "max-w-7xl bg-[#030712]/85 backdrop-blur-2xl border border-white/10 rounded-2xl px-4 sm:px-5 py-2.5 shadow-[0_20px_40px_rgba(0,0,0,0.8)]"
+            : "container px-3 sm:px-4 py-2 bg-transparent"
         }`}
       >
-        {/* Logo / Nama */}
-        <a href="#" className="text-3xl font-extrabold tracking-tighter bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 bg-clip-text text-transparent hover:scale-105 transition-transform flex items-center">
-          H <span className="text-white"> y</span><span className="text-blue-500"></span>
+        {/* Logo */}
+        <a
+          href="#"
+          className="text-2xl sm:text-3xl font-extrabold tracking-tighter bg-gradient-to-r from-blue-500 via-indigo-500 to-purple-500 bg-clip-text text-transparent hover:scale-105 transition-transform flex items-center shrink-0"
+        >
+          H<span className="text-white">y</span>
         </a>
 
-        {/* Menu Desktop */}
-        <div className="hidden md:flex gap-8">
+        {/* Menu Desktop — tampil di layar ≥ lg (1024px) */}
+        <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-gray-400 hover:text-white transition-all font-medium tracking-wide relative group"
+              className="text-gray-400 hover:text-white transition-all text-[11px] xl:text-xs 2xl:text-sm font-medium tracking-wide relative group px-2 xl:px-2.5 py-1.5 rounded-lg hover:bg-white/5"
             >
               {link.name}
-              <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-blue-500 to-purple-500 group-hover:w-full transition-all duration-300"></span>
+              <span className="absolute bottom-0.5 left-2 right-2 h-0.5 bg-gradient-to-r from-blue-500 to-purple-500 scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left rounded-full" />
             </a>
           ))}
-        </div>
+        </nav>
 
-        {/* Tombol Kanan (Language, Music & Hamburger) */}
-        <div className="flex items-center gap-3">
-          <button 
-            onClick={toggleLanguage} 
-            className="font-bold text-sm text-gray-300 hover:text-white transition-colors rounded-full border border-white/10 bg-white/5 hover:bg-white/10 w-9 h-9 flex items-center justify-center cursor-pointer"
-            title="Toggle Language"
+        {/* Tombol Kanan */}
+        <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button
+            onClick={toggleLanguage}
+            className="font-bold text-xs text-gray-300 hover:text-white transition-colors rounded-full border border-white/10 bg-white/5 hover:bg-white/10 w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center cursor-pointer"
+            title={language === 'id' ? 'Ganti Bahasa' : 'Toggle Language'}
           >
             {language.toUpperCase()}
           </button>
 
-          <button 
-            onClick={toggleMusic} 
-            className="text-gray-300 hover:text-white transition-colors rounded-full border border-white/10 bg-white/5 hover:bg-white/10 w-9 h-9 flex items-center justify-center cursor-pointer"
-            title="Play/Pause Music"
+          <button
+            onClick={toggleMusic}
+            className="text-gray-300 hover:text-white transition-colors rounded-full border border-white/10 bg-white/5 hover:bg-white/10 w-8 h-8 sm:w-9 sm:h-9 flex items-center justify-center cursor-pointer"
+            title={language === 'id' ? 'Putar/Hentikan Musik' : 'Play/Pause Music'}
           >
-            {isPlaying ? <Volume2 size={18} className="text-blue-400" /> : <VolumeX size={18} />}
+            {isPlaying ? <Volume2 size={16} className="text-blue-400" /> : <VolumeX size={16} />}
           </button>
 
-          {/* Tombol Hamburger (Mobile) */}
-          <div className="md:hidden">
-            <button 
-              onClick={() => setIsOpen(!isOpen)} 
-              className="text-white p-2 focus:outline-none cursor-pointer"
-              aria-label="Toggle menu"
-            >
-              {isOpen ? <X size={26} /> : <Menu size={26} />}
-            </button>
-          </div>
+          {/* Hamburger — tampil di layar < lg */}
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="lg:hidden text-white p-1.5 focus:outline-none cursor-pointer rounded-lg hover:bg-white/5 transition-colors"
+            aria-label={isOpen
+              ? (language === 'id' ? 'Tutup menu' : 'Close menu')
+              : (language === 'id' ? 'Buka menu' : 'Open menu')}
+          >
+            {isOpen ? <X size={22} /> : <Menu size={22} />}
+          </button>
         </div>
       </div>
 
-      {/* Menu Mobile (Dropdown) */}
+      {/* Menu Mobile / Tablet (Dropdown) */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -10, scale: 0.95 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: -10, scale: 0.95 }}
-            transition={{ duration: 0.2 }}
-            className="w-full max-w-md mt-3 md:hidden bg-[#030712]/95 backdrop-blur-2xl border border-white/10 rounded-2xl p-6 shadow-[0_20px_50px_rgba(0,0,0,0.9)] z-40"
-          >
-            <div className="flex flex-col items-center gap-4">
-              {navLinks.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  onClick={() => setIsOpen(false)}
-                  className="text-gray-300 hover:text-blue-400 text-lg font-medium tracking-wide transition-colors w-full text-center py-2 border-b border-white/5 last:border-none cursor-pointer"
-                >
-                  {link.name}
-                </a>
-              ))}
-            </div>
-          </motion.div>
+          <>
+            {/* Overlay */}
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 0.15 }}
+              className="fixed inset-0 bg-black/50 z-30 lg:hidden"
+              onClick={() => setIsOpen(false)}
+            />
+
+            <motion.div
+              initial={{ opacity: 0, y: -8, scale: 0.97 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
+              exit={{ opacity: 0, y: -8, scale: 0.97 }}
+              transition={{ duration: 0.18 }}
+              className="relative z-40 w-full max-w-sm mt-2 lg:hidden bg-[#030712]/98 backdrop-blur-2xl border border-white/10 rounded-2xl shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden"
+            >
+              <div className="grid grid-cols-2 p-3 gap-1">
+                {navLinks.map((link) => (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    onClick={() => setIsOpen(false)}
+                    className="text-gray-300 hover:text-white hover:bg-white/8 text-sm font-medium tracking-wide transition-all rounded-xl px-4 py-3 text-center border border-transparent hover:border-white/10 cursor-pointer"
+                  >
+                    {link.name}
+                  </a>
+                ))}
+              </div>
+            </motion.div>
+          </>
         )}
       </AnimatePresence>
 
-      {/* Elemen Musik */}
       <audio ref={audioRef} src={bgMusic} loop />
     </header>
   );
