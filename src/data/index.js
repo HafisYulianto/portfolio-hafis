@@ -264,25 +264,16 @@ export const organizationExperiences = {
 export const achievements = {
   id: [
     {
-      id: 1,
-      title: "Juara 1 Web Design - TeknoCom International Competition",
-      issuer: "TeknoCom International",
+      id: 0,
+      title: "Juara 1 Web Design - Innovation 4 Force (I4F) 2026 International",
+      issuer: "Politeknik Negeri Lampung",
       year: "2026",
-      desc: "Meraih Juara 1 dalam kategori Web Design pada kompetisi internasional TeknoCom 2026 dengan mengusung tema 'Next-Generation Technologies for Global Challenges'.",
-      image: teknoComImg, // Foto sertifikat/prestasi (import gambar atau isi URL)
-      link: "", // Link kredensial / sertifikat / pengumuman (opsional)
+      desc: "Meraih Juara 1 Web Design di ajang I4F 2026 International yang diikuti delegasi dari Indonesia, Malaysia, Kamboja, dan Vietnam. Bersama Resiana Pahleppi, kami merancang AeroSuoh — platform pariwisata pintar dan dasbor pemantauan geotermal untuk kawasan Suoh, Lampung Barat.",
+      image: aeroSuohImg,
+      link: "https://lnkd.in/gbMxrDTi",
     },
     {
-      id: 2,
-      title: "Juara 1 Web Programming - Teknokrat Academic Expo",
-      issuer: "Universitas Teknokrat Indonesia",
-      year: "2025",
-      desc: "Kompetisi Web Programming dengan website yang di buat, SiLapor (Sistem Lampung Melapor).",
-      image: null,
-      link: "",
-    },
-    {
-      id: 3,
+      id: 1,
       title: "Juara 1 Wilayah 1 KRTI - Divisi VTOL",
       issuer: "Puspresnas",
       year: "2025",
@@ -303,24 +294,6 @@ export const achievements = {
   en: [
     {
       id: 1,
-      title: "1st Place Web Design - TeknoCom International Competition",
-      issuer: "TeknoCom International",
-      year: "2026",
-      desc: "Achieved 1st Place in the Web Design category at the TeknoCom 2026 International Competition under the theme 'Next-Generation Technologies for Global Challenges'.",
-      image: teknoComImg,
-      link: "",
-    },
-    {
-      id: 2,
-      title: "1st Place Web Programming - Teknokrat Academic Expo",
-      issuer: "Universitas Teknokrat Indonesia",
-      year: "2025",
-      desc: "Web Programming competition featuring the created website, SiLapor (Lampung Reporting System).",
-      image: null,
-      link: "",
-    },
-    {
-      id: 3,
       title: "1st Place Region 1 KRTI - VTOL Division",
       issuer: "Puspresnas",
       year: "2025",
